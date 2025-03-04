@@ -26,6 +26,6 @@
 
 ### Contato
 
-- **Autor**: Gustavo Carneiro ([@quietbytesilence](https://github.com/quietbytesilence))
+- **Autor**: Gustavo Carneiro
 - **Telegram**: [Lieva](http://t.me/lievasomal)
 - **Projeto Educacional**: Criado para fins de aprendizado e demonstração.
