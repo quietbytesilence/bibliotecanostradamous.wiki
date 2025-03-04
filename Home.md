@@ -20,7 +20,7 @@ Bem-vindo à Wiki do projeto **Biblioteca Pública Nostradamous**! Aqui você en
 4. [Estrutura do Projeto](#estrutura-do-projeto)
 5. [Banco de Dados](#banco-de-dados)
 6. [Validações e Segurança](#validações-e-segurança)
-7. [Fluxo do Programa] (#Fluxo-do-Programa)
+7. [Fluxo do Programa](#fluxo-do-programa)
 8. [Contribuição](#contribuição)
 9. [FAQ](#faq)
 10. [Licença](#licença)
